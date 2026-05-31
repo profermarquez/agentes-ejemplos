@@ -1,0 +1,80 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.env/
+.venv/
+env/
+venv/
+env*/
+ENV/
+
+# Archivos de distribución / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# Archivos generados por el ejemplo
+# =========================
+datos.csv
+ejemplo3.py
+
+# Si querés subir estos archivos generados, comentá las dos líneas anteriores.
+# datos.csv y ejemplo3.py se pueden regenerar ejecutando el workflow/script.
+
+# =========================
+# Symphony clonado dentro del proyecto
+# =========================
+symphony/
+
+# Importante:
+# Si este repo es SOLO tu ejemplo, no conviene subir todo el código fuente de Symphony.
+# Symphony es una herramienta externa y pesa bastante.
+# Lo ideal es documentar cómo clonarlo o instalarlo, no versionarlo dentro de tu repo.
+
+# =========================
+# Mise / herramientas locales
+# =========================
+.mise.local.toml
+
+# =========================
+# Variables de entorno / secretos
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDEs / editores
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Sistema operativo
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
