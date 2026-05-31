@@ -1,14 +1,14 @@
 ---
 tracker:
   kind: linear
-  project_slug: "TU_PROYECTO_LINEAR"
+  project_slug: "ejemplo-symphony-123abc"
 
 workspace:
   root: ~/code/workspaces
 
 hooks:
   after_create: |
-    git clone git@github.com:TU_USUARIO/symphony-ejemplo-csv.git .
+    git clone https://github.com/profermarquez/agentes-ejemplos.git .
 
 agent:
   max_concurrent_agents: 1
